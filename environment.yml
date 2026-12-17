@@ -1,0 +1,10 @@
+name: szu-guardian
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - tk>=8.6,<9
+  - pip
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,4 @@
+-r requirements-cli.txt
+keyring>=25,<27; sys_platform == "darwin" or sys_platform == "linux"
+Pillow>=10,<13; sys_platform == "win32"
+pystray>=0.19.5,<1; sys_platform == "win32"
